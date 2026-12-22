@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tinyfish",
+  "displayName": "TinyFish",
+  "version": "1.0.0",
+  "description": "Web search API for AI agents. TinySearch returns ranked web, news and research-paper results; TinyFetch reads any URL as clean Markdown.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use TinyFish to search for this week's most discussed open-source AI projects and summarize the top 3 with links",
+    "Search recent research papers on retrieval-augmented generation from 2026 and list the five most relevant",
+    "Fetch these three documentation pages with TinyFish and compare how each handles authentication"
+  ],
+  "author": {
+    "name": "TinyFish",
+    "url": "https://www.tinyfish.ai"
+  },
+  "homepage": "https://docs.tinyfish.ai/mcp-integration",
+  "repository": "https://github.com/KeithZhai/tinyfish-antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "tinyfish",
+    "web search",
+    "search api",
+    "web fetch",
+    "markdown",
+    "research papers",
+    "news search",
+    "mcp"
+  ]
+}
