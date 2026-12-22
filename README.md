@@ -1,6 +1,6 @@
 # TinyFish plugin for Google Antigravity
 
-Search the live web and read any page from Antigravity. This plugin connects Antigravity to [TinyFish](https://www.tinyfish.ai), a search API for AI agents, through TinyFish's hosted MCP server at `https://agent.tinyfish.ai/mcp`.
+Search the live web and read any page from Antigravity. This plugin connects Antigravity to TinySearch, [TinyFish](https://www.tinyfish.ai)'s web search API built for agents, and to TinyFetch for full page text, through TinyFish's hosted MCP server at `https://agent.tinyfish.ai/mcp`.
 
 ## What it adds
 
